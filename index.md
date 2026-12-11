@@ -91,7 +91,7 @@ Many things Tania accuses others of, especially the most absurd accusations like
 
 ![Screenshot](images/image13.jpg)
 
-**Violent Threats: **Tania will resort to making violent threats to targeted individuals, or intimidation tactics such as repeatedly challenging a targeted individual to publicly post their home address.
+**Violent Threats:** Tania will resort to making violent threats to targeted individuals, or intimidation tactics such as repeatedly challenging a targeted individual to publicly post their home address.
 
 ![Screenshot](images/image15.png)
 
